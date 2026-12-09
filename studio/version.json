@@ -1,9 +1,9 @@
 {
-  "version": "3.103.0",
+  "version": "3.104.0",
   "needsShell": 15,
-  "shellHash": "adb5286a228a6ae49f261235d7946447b1d084c8428f55ab07f8f2a758247ce5",
-  "shellApi": 64,
+  "shellHash": "0cea3450722e9e53fb84854d5fdff93e75bc7b6514a316ab072845c52d05e7ed",
+  "shellApi": 65,
   "notes": [
-    "Tendances & tags > « Analyser ma description » : le Studio propose maintenant ta description réorganisée (début avec les mots du titre, phrases recopiées retirées, chapitres, liens, code, 3 hashtags), dans l’ordre des vidéos les plus rapides de la semaine. Chaque changement dit pourquoi ; rien n’est inventé : ce que toi seul peux écrire est entre crochets."
+    "Montage : une vidéo que le Montage ne savait pas lire (AVI en DivX / Xvid, WMV, MPEG, VOB…) n’est plus refusée : le Studio en fait tout seul une copie MP4 (VidéosStudio - Vidéos converties), avec une barre d’avancement et « Arrêter », puis l’ajoute. Ton fichier d’origine ne change pas. Demande la « Mise à jour complète »."
   ]
 }
