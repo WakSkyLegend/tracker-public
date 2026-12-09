@@ -1,9 +1,9 @@
 {
-  "version": "3.102.0",
+  "version": "3.103.0",
   "needsShell": 15,
   "shellHash": "adb5286a228a6ae49f261235d7946447b1d084c8428f55ab07f8f2a758247ce5",
   "shellApi": 64,
   "notes": [
-    "Agents IA, Accueil et Idées de vidéos : les actus en espagnol, en portugais et en italien sont maintenant traduites en français par le Studio lui-même, comme l’anglais (dictionnaire et règles de grammaire, sans service et sans rien installer). Les autres langues (allemand, japonais…) restent dans leur langue tant que Cloudflare n’est pas relié."
+    "Tendances & tags > « Analyser ma description » : le Studio propose maintenant ta description réorganisée (début avec les mots du titre, phrases recopiées retirées, chapitres, liens, code, 3 hashtags), dans l’ordre des vidéos les plus rapides de la semaine. Chaque changement dit pourquoi ; rien n’est inventé : ce que toi seul peux écrire est entre crochets."
   ]
 }
