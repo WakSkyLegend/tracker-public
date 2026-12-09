@@ -1,9 +1,9 @@
 {
-  "version": "3.100.0",
+  "version": "3.101.0",
   "needsShell": 15,
-  "shellHash": "b1839bd01da1f874b3e37bd11c85c9182ef3167fd46b1332fa14bfac3318355c",
-  "shellApi": 63,
+  "shellHash": "adb5286a228a6ae49f261235d7946447b1d084c8428f55ab07f8f2a758247ce5",
+  "shellApi": 64,
   "notes": [
-    "Tendances & tags > « Trouver un meilleur titre » : tous les titres (le tien, tes retouches, les titres dans la tendance) sont classés par potentiel de vues, en %, comme les notes des Idées de vidéos. La fiabilité de la note est affichée : elle est vérifiée à l’aveugle sur les vidéos lues cette semaine (50 = au hasard, 100 = parfait)."
+    "Tendances & tags > « Analyser ma description » : colle ta description, le Studio la juge avec ton titre. Une note sur 100, les points forts, les points faibles, et les mots-clés à utiliser (ceux de ton titre, les recherches YouTube et les mots des vidéos rapides de la semaine), comparés aux vidéos les plus rapides. Demande la « Mise à jour complète »."
   ]
 }
