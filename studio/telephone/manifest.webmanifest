@@ -1,0 +1,16 @@
+{
+  "name": "WakSkyLegend Studio",
+  "short_name": "Studio",
+  "description": "Ton planning et ta Boîte à idées, synchronisés avec le Studio du PC.",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "scope": "../",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#15161c",
+  "theme_color": "#15161c",
+  "icons": [
+    { "src": "../mobile/icons/icon192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "../mobile/icons/icon512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

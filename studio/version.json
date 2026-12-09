@@ -1,0 +1,11 @@
+{
+  "version": "3.97.0",
+  "needsShell": 15,
+  "shellHash": "b1839bd01da1f874b3e37bd11c85c9182ef3167fd46b1332fa14bfac3318355c",
+  "shellApi": 63,
+  "notes": [
+    "Studio sur téléphone (Android) : ton planning et ta Boîte à idées dans une appli web, synchronisés avec le Studio par ton dépôt GitHub privé, même sans réseau. Adresse et étapes dans Paramètres > Données & PC > « Studio sur téléphone ». « Mise à jour complète » requise.",
+    "Synchronisation directe : le Calendrier et la Boîte à idées se mettent à jour toutes les minutes entre tes PC et ton téléphone, Studio ouvert ; deux changements faits des deux côtés sont réunis, aucun n’est écrasé.",
+    "Boîte à idées : elle est maintenant rangée dans ton dossier Data (donc sauvegardée et synchronisée) ; ses cartes y sont reprises la première fois que tu l’ouvres, sans rien perdre."
+  ]
+}

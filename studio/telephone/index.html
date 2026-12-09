@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="
+  default-src 'self';
+  connect-src 'self' https://api.github.com;
+  img-src 'self' data:;
+  style-src 'self';
+  script-src 'self';
+  manifest-src 'self';
+  worker-src 'self';
+  base-uri 'none';
+  form-action 'none';
+  object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#15161c">
+<title>WakSkyLegend Studio</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="../mobile/icons/icon192.png">
+<link rel="apple-touch-icon" href="../mobile/icons/icon192.png">
+<link rel="stylesheet" href="./app.css">
+</head>
+<body>
+<div id="app" class="tel-app"><p class="tel-note">Chargement du Studio…</p></div>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
