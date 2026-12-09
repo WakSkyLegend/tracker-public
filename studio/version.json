@@ -1,9 +1,9 @@
 {
-  "version": "3.98.0",
+  "version": "3.99.0",
   "needsShell": 15,
   "shellHash": "b1839bd01da1f874b3e37bd11c85c9182ef3167fd46b1332fa14bfac3318355c",
   "shellApi": 63,
   "notes": [
-    "Tendances & tags (YouTube) : nouvelle carte « Trouver un meilleur titre ». Écris ton titre ou ton idée : le Studio lit les vidéos de la semaine sur ce sujet, mesure ce qu’ont en commun les titres de celles qui prennent le plus de vues (« j’ai… », MAJUSCULES, « ! », place du nom du jeu…) et te propose ton titre réécrit, avec un indice et ses raisons. Sans IA : tes mots sont gardés."
+    "Tendances & tags > « Trouver un meilleur titre » : en plus de ton titre retouché, d’autres titres sur ton sujet, construits avec les tournures qui marchent cette semaine (« Je découvre… », « Les secrets de… », « … va tout changer… », « 10 choses à savoir sur… »). Chacun a un indice, la tournure vue chez combien de chaînes et un vrai titre qui l’emploie."
   ]
 }
