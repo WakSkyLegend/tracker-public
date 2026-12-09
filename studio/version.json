@@ -1,9 +1,9 @@
 {
-  "version": "3.99.0",
+  "version": "3.100.0",
   "needsShell": 15,
   "shellHash": "b1839bd01da1f874b3e37bd11c85c9182ef3167fd46b1332fa14bfac3318355c",
   "shellApi": 63,
   "notes": [
-    "Tendances & tags > « Trouver un meilleur titre » : en plus de ton titre retouché, d’autres titres sur ton sujet, construits avec les tournures qui marchent cette semaine (« Je découvre… », « Les secrets de… », « … va tout changer… », « 10 choses à savoir sur… »). Chacun a un indice, la tournure vue chez combien de chaînes et un vrai titre qui l’emploie."
+    "Tendances & tags > « Trouver un meilleur titre » : tous les titres (le tien, tes retouches, les titres dans la tendance) sont classés par potentiel de vues, en %, comme les notes des Idées de vidéos. La fiabilité de la note est affichée : elle est vérifiée à l’aveugle sur les vidéos lues cette semaine (50 = au hasard, 100 = parfait)."
   ]
 }
