@@ -1,9 +1,9 @@
 {
-  "version": "3.104.0",
+  "version": "3.105.0",
   "needsShell": 15,
-  "shellHash": "0cea3450722e9e53fb84854d5fdff93e75bc7b6514a316ab072845c52d05e7ed",
-  "shellApi": 65,
+  "shellHash": "cc46fd7d2ea8ef8b442653da29fa8bccdce1b806e24542d9198737d9b2cdb5f2",
+  "shellApi": 66,
   "notes": [
-    "Montage : une vidéo que le Montage ne savait pas lire (AVI en DivX / Xvid, WMV, MPEG, VOB…) n’est plus refusée : le Studio en fait tout seul une copie MP4 (VidéosStudio - Vidéos converties), avec une barre d’avancement et « Arrêter », puis l’ajoute. Ton fichier d’origine ne change pas. Demande la « Mise à jour complète »."
+    "Montage : un film à 25 ou 24 images/s exporté à 60 saccadait (chaque image tenue tantôt 3, tantôt 2 images). Nouvelle case « Fluidifier les vidéos d’une autre cadence », cochée : avant l’export, chaque image manquante est calculée d’après l’image d’avant et celle d’après. « Améliorer la qualité » garde la cadence du film. Demande la « Mise à jour complète »."
   ]
 }
