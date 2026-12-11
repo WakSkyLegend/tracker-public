@@ -1,9 +1,9 @@
 {
-  "version": "3.105.0",
+  "version": "3.106.0",
   "needsShell": 15,
   "shellHash": "cc46fd7d2ea8ef8b442653da29fa8bccdce1b806e24542d9198737d9b2cdb5f2",
   "shellApi": 66,
   "notes": [
-    "Montage : un film à 25 ou 24 images/s exporté à 60 saccadait (chaque image tenue tantôt 3, tantôt 2 images). Nouvelle case « Fluidifier les vidéos d’une autre cadence », cochée : avant l’export, chaque image manquante est calculée d’après l’image d’avant et celle d’après. « Améliorer la qualité » garde la cadence du film. Demande la « Mise à jour complète »."
+    "Montage : bouton « Recadrer » (touche R) dans le moniteur de séquence. L’image entière du clip s’affiche, la partie coupée est assombrie : tire les bords ou les coins, ou déplace le cadre. Case « Garder le format de l’image finale » pour que l’image remplisse l’écran. Entrée pour finir, Ctrl+Z annule un geste. Arrive par la mise à jour automatique."
   ]
 }
