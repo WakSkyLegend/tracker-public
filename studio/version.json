@@ -1,9 +1,9 @@
 {
-  "version": "3.106.0",
+  "version": "3.106.1",
   "needsShell": 15,
   "shellHash": "cc46fd7d2ea8ef8b442653da29fa8bccdce1b806e24542d9198737d9b2cdb5f2",
   "shellApi": 66,
   "notes": [
-    "Montage : bouton « Recadrer » (touche R) dans le moniteur de séquence. L’image entière du clip s’affiche, la partie coupée est assombrie : tire les bords ou les coins, ou déplace le cadre. Case « Garder le format de l’image finale » pour que l’image remplisse l’écran. Entrée pour finir, Ctrl+Z annule un geste. Arrive par la mise à jour automatique."
+    "Montage : grosses saccades dans un export « Image par image » avec « Fluidifier » (vers 19 min de « Les 3 royaumes ») : pendant l’export, le Studio gardait parfois une image en avance, puis répétait ou revenait en arrière. Il revient maintenant toujours sur la bonne image. Mesuré sur la même scène : 0 image répétée ou sautée sur 1 200 (186 avant). Il faut refaire l’export."
   ]
 }
