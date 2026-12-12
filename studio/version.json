@@ -1,9 +1,9 @@
 {
-  "version": "3.108.0",
+  "version": "3.111.0",
   "needsShell": 15,
-  "shellHash": "82df33fd0f5f467bb2ad98a816c1c0b75a5bc8bb4ac98039283d535f070289ea",
-  "shellApi": 67,
+  "shellHash": "c713b065e982ca129dd43e8d3335a25b66af9c084d832f3ee26ae55e5ea1a561",
+  "shellApi": 68,
   "notes": [
-    "Tes données mieux protégées : les gros médias des outils (musiques du Compositeur…) sont rangés à part, donc tes projets repartent vers GitHub ; la copie du jour est faite même si le Studio reste ouvert, et une copie sautée est dite à l'écran ; la liste des vidéos du Montage s'écrit sans risque ; si le disque S: manquait, rien n'écrase la version en ligne. « Mise à jour complète » requise."
+    "L'habillage n'est plus « à l'essai » : Actuel, Verre, Néon et Épuré restent au choix dans Apparence. Ctrl+K ne te fait plus quitter un texte en cours d'écriture. Le Montage te tutoie, comme le reste du Studio. Nouveau bouton « Mettre à jour yt-dlp » (onglet Mise à jour) : il installe la dernière version officielle, vérifiée ; il faut d'abord la « Mise à jour complète »."
   ]
 }
