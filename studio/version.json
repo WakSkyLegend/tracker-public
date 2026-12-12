@@ -1,9 +1,9 @@
 {
-  "version": "3.114.0",
+  "version": "3.115.0",
   "needsShell": 15,
   "shellHash": "131c6678a4fe2215e0da0ab3f6b93b60f40da5e04450b56232c4094581d616c9",
   "shellApi": 71,
   "notes": [
-    "Montage > « 🔤 Traduire » > « Toute la vidéo… » : le Studio parcourt la vidéo, lit chaque texte (bulles, titres…) et le traduit en français avec le traducteur de Firefox intégré : sur ton PC, sans compte ni censure. Tu vérifies la liste, un clic remplace tout. Chaque langue se télécharge une fois (25 Mo). « Traduire automatiquement » remplit un texte seul. Demande la « Mise à jour complète »."
+    "Montage > « 🔤 Traduire » : nouveau choix « Lettres seulement (décor gardé) » pour effacer l'ancien texte. Seules les lettres sont effacées et rebouchées avec le décor d'à côté : pas de bandeau, la bulle, le ciel ou le jeu restent visibles derrière le nouveau texte, qui reprend la couleur des lettres d'origine. Marche aussi pour « Toute la vidéo… ». Fond qui bouge : garde le bandeau."
   ]
 }
