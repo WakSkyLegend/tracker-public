@@ -1,9 +1,9 @@
 {
-  "version": "3.107.0",
+  "version": "3.108.0",
   "needsShell": 15,
-  "shellHash": "cc46fd7d2ea8ef8b442653da29fa8bccdce1b806e24542d9198737d9b2cdb5f2",
-  "shellApi": 66,
+  "shellHash": "82df33fd0f5f467bb2ad98a816c1c0b75a5bc8bb4ac98039283d535f070289ea",
+  "shellApi": 67,
   "notes": [
-    "Accueil : tes agents cherchent déjà tout seuls (un compte toutes les minutes, chacun à son tour) ; la carte le dit maintenant (« 8 agents en recherche automatique · dernier passage il y a 1 min », ou l’agent lu en ce moment) et les nouvelles infos arrivent sans clic. Si le moteur tardait à démarrer, l’Accueil arrêtait de relire les agents jusqu’à un clic : il réessaie seul toutes les 10 s."
+    "Tes données mieux protégées : les gros médias des outils (musiques du Compositeur…) sont rangés à part, donc tes projets repartent vers GitHub ; la copie du jour est faite même si le Studio reste ouvert, et une copie sautée est dite à l'écran ; la liste des vidéos du Montage s'écrit sans risque ; si le disque S: manquait, rien n'écrase la version en ligne. « Mise à jour complète » requise."
   ]
 }
