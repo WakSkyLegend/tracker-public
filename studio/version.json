@@ -1,9 +1,9 @@
 {
-  "version": "3.106.1",
+  "version": "3.107.0",
   "needsShell": 15,
   "shellHash": "cc46fd7d2ea8ef8b442653da29fa8bccdce1b806e24542d9198737d9b2cdb5f2",
   "shellApi": 66,
   "notes": [
-    "Montage : grosses saccades dans un export « Image par image » avec « Fluidifier » (vers 19 min de « Les 3 royaumes ») : pendant l’export, le Studio gardait parfois une image en avance, puis répétait ou revenait en arrière. Il revient maintenant toujours sur la bonne image. Mesuré sur la même scène : 0 image répétée ou sautée sur 1 200 (186 avant). Il faut refaire l’export."
+    "Accueil : tes agents cherchent déjà tout seuls (un compte toutes les minutes, chacun à son tour) ; la carte le dit maintenant (« 8 agents en recherche automatique · dernier passage il y a 1 min », ou l’agent lu en ce moment) et les nouvelles infos arrivent sans clic. Si le moteur tardait à démarrer, l’Accueil arrêtait de relire les agents jusqu’à un clic : il réessaie seul toutes les 10 s."
   ]
 }
