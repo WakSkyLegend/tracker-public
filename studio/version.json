@@ -1,9 +1,9 @@
 {
-  "version": "3.111.0",
+  "version": "3.113.0",
   "needsShell": 15,
-  "shellHash": "c713b065e982ca129dd43e8d3335a25b66af9c084d832f3ee26ae55e5ea1a561",
-  "shellApi": 68,
+  "shellHash": "89609851e1cc2130e2897aca4ed10f7098ac29bb80e09ce170c255cbcce7778f",
+  "shellApi": 70,
   "notes": [
-    "L'habillage n'est plus « à l'essai » : Actuel, Verre, Néon et Épuré restent au choix dans Apparence. Ctrl+K ne te fait plus quitter un texte en cours d'écriture. Le Montage te tutoie, comme le reste du Studio. Nouveau bouton « Mettre à jour yt-dlp » (onglet Mise à jour) : il installe la dernière version officielle, vérifiée ; il faut d'abord la « Mise à jour complète »."
+    "Nouveau dans le Montage : « 🔤 Traduire » remplace un texte incrusté dans la vidéo. Le Studio repère le texte avec le lecteur de Windows (rien d'installé, rien ne sort du PC), tu écris la traduction, puis il cache l'ancien texte (bandeau, flou ou fond rebouché) et pose le tien au même endroit. Tout reste modifiable sur la timeline et Ctrl+Z annule. Le repérage demande la « Mise à jour complète »."
   ]
 }
