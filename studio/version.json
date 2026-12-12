@@ -1,9 +1,9 @@
 {
-  "version": "3.113.0",
+  "version": "3.114.0",
   "needsShell": 15,
-  "shellHash": "89609851e1cc2130e2897aca4ed10f7098ac29bb80e09ce170c255cbcce7778f",
-  "shellApi": 70,
+  "shellHash": "131c6678a4fe2215e0da0ab3f6b93b60f40da5e04450b56232c4094581d616c9",
+  "shellApi": 71,
   "notes": [
-    "Nouveau dans le Montage : « 🔤 Traduire » remplace un texte incrusté dans la vidéo. Le Studio repère le texte avec le lecteur de Windows (rien d'installé, rien ne sort du PC), tu écris la traduction, puis il cache l'ancien texte (bandeau, flou ou fond rebouché) et pose le tien au même endroit. Tout reste modifiable sur la timeline et Ctrl+Z annule. Le repérage demande la « Mise à jour complète »."
+    "Montage > « 🔤 Traduire » > « Toute la vidéo… » : le Studio parcourt la vidéo, lit chaque texte (bulles, titres…) et le traduit en français avec le traducteur de Firefox intégré : sur ton PC, sans compte ni censure. Tu vérifies la liste, un clic remplace tout. Chaque langue se télécharge une fois (25 Mo). « Traduire automatiquement » remplit un texte seul. Demande la « Mise à jour complète »."
   ]
 }
