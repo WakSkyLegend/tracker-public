@@ -1,9 +1,9 @@
 {
-  "version": "3.121.0",
+  "version": "3.122.1",
   "needsShell": 15,
   "shellHash": "4026b0461279f5e5d762803ff6358f579e68a8672f5757f805de0a5c76dcb93f",
   "shellApi": 73,
   "notes": [
-    "Montage : « Traduire toute la vidéo » continue quand tu changes d'onglet, comme l'export ; sa progression s'affiche en bas des autres espaces, et un message prévient quand la liste est prête. Les fenêtres du Montage (export, traduction…) se déplacent : prends-les par leur titre ; double-clic sur le titre pour les remettre au centre."
+    "Paramètres > Mise à jour : quand un espace a un travail en cours (export ou traduction du Montage, envoi d'une vidéo…), « Redémarrer » et « Recharger » ne restent plus sans effet : un message dit lequel bloque et quoi faire. Après une « Mise à jour complète » dont le moteur n'a pas changé, le Studio le dit et propose simplement de recharger."
   ]
 }
