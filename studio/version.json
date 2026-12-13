@@ -1,9 +1,9 @@
 {
-  "version": "3.115.0",
+  "version": "3.117.0",
   "needsShell": 15,
-  "shellHash": "131c6678a4fe2215e0da0ab3f6b93b60f40da5e04450b56232c4094581d616c9",
-  "shellApi": 71,
+  "shellHash": "4026b0461279f5e5d762803ff6358f579e68a8672f5757f805de0a5c76dcb93f",
+  "shellApi": 73,
   "notes": [
-    "Montage > « 🔤 Traduire » : nouveau choix « Lettres seulement (décor gardé) » pour effacer l'ancien texte. Seules les lettres sont effacées et rebouchées avec le décor d'à côté : pas de bandeau, la bulle, le ciel ou le jeu restent visibles derrière le nouveau texte, qui reprend la couleur des lettres d'origine. Marche aussi pour « Toute la vidéo… ». Fond qui bouge : garde le bandeau."
+    "Comptes & publications : Instagram en direct. Coche Instagram, et le Studio publie ta vidéo en Reel avec la légende (titre, description, hashtags), en même temps que YouTube s'il est coché. À relier une fois (15 min guidées) : compte Instagram professionnel lié à ta Page Facebook et petite application Meta à toi. Un réseau déjà publié n'est jamais renvoyé. Demande la « Mise à jour complète »."
   ]
 }
