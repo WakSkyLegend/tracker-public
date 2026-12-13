@@ -1,9 +1,9 @@
 {
-  "version": "3.122.1",
+  "version": "3.122.2",
   "needsShell": 15,
   "shellHash": "4026b0461279f5e5d762803ff6358f579e68a8672f5757f805de0a5c76dcb93f",
   "shellApi": 73,
   "notes": [
-    "Paramètres > Mise à jour : quand un espace a un travail en cours (export ou traduction du Montage, envoi d'une vidéo…), « Redémarrer » et « Recharger » ne restent plus sans effet : un message dit lequel bloque et quoi faire. Après une « Mise à jour complète » dont le moteur n'a pas changé, le Studio le dit et propose simplement de recharger."
+    "Montage : « Remplacer » de la traduction n'ajoute plus une piste par texte qui se chevauche : les pistes « Effacements » libres resservent. S'il y a vraiment trop de textes à la fois (plus de 64 pistes), rien n'est ajouté et un message dit quoi faire. « Projet trop volumineux » dit maintenant combien de pistes il y a et quoi faire."
   ]
 }
