@@ -1,9 +1,9 @@
 {
-  "version": "3.122.3",
+  "version": "3.122.4",
   "needsShell": 15,
   "shellHash": "4026b0461279f5e5d762803ff6358f579e68a8672f5757f805de0a5c76dcb93f",
   "shellApi": 73,
   "notes": [
-    "Montage, « Traduire toute la vidéo » : chaque ligne traduite est posée sur sa ligne d'origine, au même bord (boîte de dialogue alignée à gauche) et lettres sur lettres, au lieu d'un bloc centré. Mise à jour : ton montage en cours est enregistré avant, puis rouvert au même endroit (même image, même élément choisi)."
+    "Montage, bibliothèque des médias : une case sur chaque média, « Tout sélectionner » et « Retirer la sélection ». Tout cocher, décocher la vidéo à garder, puis retirer le reste d'un coup (avec ou sans leurs séquences dans la timeline). Maj + clic coche toute la suite ; Ctrl+Z annule."
   ]
 }
