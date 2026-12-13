@@ -1,9 +1,9 @@
 {
-  "version": "3.119.0",
+  "version": "3.120.0",
   "needsShell": 15,
   "shellHash": "4026b0461279f5e5d762803ff6358f579e68a8672f5757f805de0a5c76dcb93f",
   "shellApi": 73,
   "notes": [
-    "Montage, « Lettres seulement » : le décor sous les lettres effacées est maintenant recalculé à partir du dessin autour, par petits morceaux copiés, et les traits continuent à travers. Fini les taches en forme de lettres et la distorsion. Les lettres ne sont cherchées que sur les lignes lues. Un peu plus long : environ 3 s par texte."
+    "Montage, « Traduire toute la vidéo » : chaque texte est maintenant remplacé à l'image exacte où il apparaît et disparaît (avant, jusqu'à une demi-seconde d'écart). Un texte qui change seulement dans une boîte de dialogue n'est plus raté, et un texte qui s'écrit lettre par lettre est traduit en entier dès sa première lettre."
   ]
 }
