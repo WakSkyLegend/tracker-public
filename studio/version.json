@@ -1,9 +1,9 @@
 {
-  "version": "3.117.0",
+  "version": "3.118.0",
   "needsShell": 15,
   "shellHash": "4026b0461279f5e5d762803ff6358f579e68a8672f5757f805de0a5c76dcb93f",
   "shellApi": 73,
   "notes": [
-    "Comptes & publications : Instagram en direct. Coche Instagram, et le Studio publie ta vidéo en Reel avec la légende (titre, description, hashtags), en même temps que YouTube s'il est coché. À relier une fois (15 min guidées) : compte Instagram professionnel lié à ta Page Facebook et petite application Meta à toi. Un réseau déjà publié n'est jamais renvoyé. Demande la « Mise à jour complète »."
+    "Montage, « 🔤 Traduire » : trace un cadre autour d'une zone (des sous-titres par exemple), puis « Toute la vidéo dans cette zone… ». Le Studio regarde seulement cette zone du début à la fin, traduit en entier chaque texte qui y apparaît et le remplace. Par défaut, seules les lettres sont effacées : l'image derrière reste celle de la vidéo."
   ]
 }
