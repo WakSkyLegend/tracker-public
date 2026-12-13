@@ -1,9 +1,9 @@
 {
-  "version": "3.118.0",
+  "version": "3.119.0",
   "needsShell": 15,
   "shellHash": "4026b0461279f5e5d762803ff6358f579e68a8672f5757f805de0a5c76dcb93f",
   "shellApi": 73,
   "notes": [
-    "Montage, « 🔤 Traduire » : trace un cadre autour d'une zone (des sous-titres par exemple), puis « Toute la vidéo dans cette zone… ». Le Studio regarde seulement cette zone du début à la fin, traduit en entier chaque texte qui y apparaît et le remplace. Par défaut, seules les lettres sont effacées : l'image derrière reste celle de la vidéo."
+    "Montage, « Lettres seulement » : le décor sous les lettres effacées est maintenant recalculé à partir du dessin autour, par petits morceaux copiés, et les traits continuent à travers. Fini les taches en forme de lettres et la distorsion. Les lettres ne sont cherchées que sur les lignes lues. Un peu plus long : environ 3 s par texte."
   ]
 }
