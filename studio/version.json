@@ -1,9 +1,9 @@
 {
-  "version": "3.122.2",
+  "version": "3.122.3",
   "needsShell": 15,
   "shellHash": "4026b0461279f5e5d762803ff6358f579e68a8672f5757f805de0a5c76dcb93f",
   "shellApi": 73,
   "notes": [
-    "Montage : « Remplacer » de la traduction n'ajoute plus une piste par texte qui se chevauche : les pistes « Effacements » libres resservent. S'il y a vraiment trop de textes à la fois (plus de 64 pistes), rien n'est ajouté et un message dit quoi faire. « Projet trop volumineux » dit maintenant combien de pistes il y a et quoi faire."
+    "Montage, « Traduire toute la vidéo » : chaque ligne traduite est posée sur sa ligne d'origine, au même bord (boîte de dialogue alignée à gauche) et lettres sur lettres, au lieu d'un bloc centré. Mise à jour : ton montage en cours est enregistré avant, puis rouvert au même endroit (même image, même élément choisi)."
   ]
 }
