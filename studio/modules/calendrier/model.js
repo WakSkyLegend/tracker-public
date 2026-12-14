@@ -16,11 +16,21 @@ export const validDate = (value) =>
   typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value)
   && new Date(value + 'T12:00:00Z').toISOString().slice(0, 10) === value;
 
+// (3.124.0) Les formats de date sont fabriqués une seule fois : en fabriquer un à chaque appel
+// coûtait 3,8 s de calcul toutes les 30 s sur l'Accueil (un calendrier bien rempli).
+const FORMATS = new Map();
+function formatOf(options) {
+  const key = Object.keys(options).join();
+  let format = FORMATS.get(key);
+  if (!format) {
+    format = new Intl.DateTimeFormat('en-CA', { timeZone: ZONE, hourCycle: 'h23', ...options });
+    FORMATS.set(key, format);
+  }
+  return format;
+}
+
 function parisParts(value, options) {
-  const format = new Intl.DateTimeFormat('en-CA', {
-    timeZone: ZONE, hourCycle: 'h23', ...options,
-  });
-  const parts = format.formatToParts(new Date(value));
+  const parts = formatOf(options).formatToParts(new Date(value));
   return (type) => parts.find((part) => part.type === type)?.value;
 }
 
@@ -37,8 +47,20 @@ export function parisLocal(value) {
   return `${get('year')}-${get('month')}-${get('day')}T${get('hour')}:${get('minute')}`;
 }
 
-// Convertit « 2026-11-15T21:00 » (heure de Paris) en instant UTC.
+// Convertit « 2026-11-15T21:00 » (heure de Paris) en instant UTC. (3.124.0) Les conversions
+// déjà faites sont retenues (même réponse, sans recalcul) : la frise de l'Accueil demande les
+// mêmes minuits pour chaque rendez-vous.
+const INSTANTS = new Map();
 export function parisInstant(local) {
+  const known = INSTANTS.get(local);
+  if (known) return known;
+  const value = computeInstant(local);
+  if (INSTANTS.size >= 4000) INSTANTS.clear();
+  INSTANTS.set(local, value);
+  return value;
+}
+
+function computeInstant(local) {
   if (!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(local)) {
     throw new Error('Date et heure invalides.');
   }

@@ -1,9 +1,9 @@
 {
-  "version": "3.123.0",
+  "version": "3.124.0",
   "needsShell": 15,
-  "shellHash": "7d794ad6df8524c3afbe57f6983ac43561ef2754e2e6ccac24c638ce07ee3ebc",
-  "shellApi": 74,
+  "shellHash": "ce2a0cf893865c62b0ba4a094b61d234a970c9ead1a6132adc97193877a2140f",
+  "shellApi": 75,
   "notes": [
-    "Montage, traduire toute la vidéo : plus de 2 fois plus rapide (calage, effacement, ajout). Nouvelle case « Tout faire seul » : remplace les textes puis exporte la vidéo sans toi, l'emplacement étant demandé au départ (après la « Mise à jour complète »). Une traduction interrompue (Studio fermé) se reprend : bouton « Reprendre » à la réouverture de la fenêtre."
+    "Studio plus léger au repos : l'Accueil ne relit plus tous tes montages toutes les 30 s et calcule l'agenda bien plus vite (5 % d'un cœur au lieu de 17 %). Audit : rendez-vous qui ne s'effacent plus entre eux, double clic sans doublon, copie des outils et étiquettes protégées, vidéo finie gardée si Windows refuse son nom, Reel long envoyé jusqu'au bout (après la « Mise à jour complète »)."
   ]
 }
