@@ -1,9 +1,9 @@
 {
-  "version": "3.125.0",
+  "version": "3.126.0",
   "needsShell": 15,
-  "shellHash": "ce2a0cf893865c62b0ba4a094b61d234a970c9ead1a6132adc97193877a2140f",
-  "shellApi": 75,
+  "shellHash": "426bb6d20ed5044e74de8f69894040f4d78ed2d7e1fb9005c40c2e87ed2d9895",
+  "shellApi": 76,
   "notes": [
-    "Traduire toute la vidéo : une relance ne relit plus les traductions déjà posées (texte illisible) et « Remplacer » retire l'ancienne au lieu d'empiler. Un texte qui s'écrit pendant l'ouverture de la boîte de dialogue n'est plus traduit en petits bouts. Les lettres trop sombres sur leur fond passent en blanc."
+    "Traduire toute la vidéo : quand Windows croyait le texte penché (peu de mots à l'écran), il donnait de fausses places et la traduction se posait de travers en petits morceaux ; les mots sont remis à leur vraie place. Les morceaux lus pendant que la boîte de dialogue s'ouvre ou se ferme ne sont plus traduits à part. À installer avec « Mise à jour complète »."
   ]
 }
