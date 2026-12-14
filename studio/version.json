@@ -1,9 +1,9 @@
 {
-  "version": "3.122.5",
+  "version": "3.123.0",
   "needsShell": 15,
-  "shellHash": "4026b0461279f5e5d762803ff6358f579e68a8672f5757f805de0a5c76dcb93f",
-  "shellApi": 73,
+  "shellHash": "7d794ad6df8524c3afbe57f6983ac43561ef2754e2e6ccac24c638ce07ee3ebc",
+  "shellApi": 74,
   "notes": [
-    "Montage, traduire toute la vidéo : une ligne que Windows lisait en deux morceaux redevient une seule ligne, un bout de phrase lu pendant que le texte s'écrit (le petit « Votre » en trop) est écarté, deux textes au même endroit ne se chevauchent plus, et les morceaux d'une même boîte ont la même taille de lettres."
+    "Montage, traduire toute la vidéo : plus de 2 fois plus rapide (calage, effacement, ajout). Nouvelle case « Tout faire seul » : remplace les textes puis exporte la vidéo sans toi, l'emplacement étant demandé au départ (après la « Mise à jour complète »). Une traduction interrompue (Studio fermé) se reprend : bouton « Reprendre » à la réouverture de la fenêtre."
   ]
 }
