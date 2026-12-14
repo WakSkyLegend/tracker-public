@@ -1,9 +1,9 @@
 {
-  "version": "3.124.0",
+  "version": "3.125.0",
   "needsShell": 15,
   "shellHash": "ce2a0cf893865c62b0ba4a094b61d234a970c9ead1a6132adc97193877a2140f",
   "shellApi": 75,
   "notes": [
-    "Studio plus léger au repos : l'Accueil ne relit plus tous tes montages toutes les 30 s et calcule l'agenda bien plus vite (5 % d'un cœur au lieu de 17 %). Audit : rendez-vous qui ne s'effacent plus entre eux, double clic sans doublon, copie des outils et étiquettes protégées, vidéo finie gardée si Windows refuse son nom, Reel long envoyé jusqu'au bout (après la « Mise à jour complète »)."
+    "Traduire toute la vidéo : une relance ne relit plus les traductions déjà posées (texte illisible) et « Remplacer » retire l'ancienne au lieu d'empiler. Un texte qui s'écrit pendant l'ouverture de la boîte de dialogue n'est plus traduit en petits bouts. Les lettres trop sombres sur leur fond passent en blanc."
   ]
 }
