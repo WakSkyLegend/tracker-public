@@ -1,9 +1,9 @@
 {
-  "version": "3.128.0",
+  "version": "3.129.0",
   "needsShell": 15,
-  "shellHash": "19d92d0ee18d54e4e5b9a20f12c1dd46ea2d177f5efb6f0731b03e5118d29927",
-  "shellApi": 79,
+  "shellHash": "2f5e3c671000e1e33b0748eee7b793ae73977ef99b8f7a1baa20000c7c88758d",
+  "shellApi": 80,
   "notes": [
-    "Musiques : nouveau choix « Chansons avec voix », une IA qui chante tes paroles (ou une musique sans voix), créée sur ton PC, gratuite, utilisable dans tes vidéos et tes streams. Le Studio la télécharge seul la première fois (12,5 Go, une dizaine de minutes) : rien à installer toi-même. Tu peux quitter la page pendant la création. À installer avec « Mise à jour complète »."
+    "Copie de sécurité du jour : plus de limite de 200 Mo. Les gros fichiers (outils, musiques) sont rangés une seule fois dans Sauvegardes\\gros-fichiers et ne sont plus recopiés : la copie se fait chaque jour, sans gel, et se restaure. Elle ne saute que si le disque a moins de 2 Go libres. À installer avec « Mise à jour complète »."
   ]
 }
