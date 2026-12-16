@@ -1,9 +1,9 @@
 {
-  "version": "3.133.0",
+  "version": "3.134.0",
   "needsShell": 15,
-  "shellHash": "ec9681918832e1bb5b5eaee2739e79001fb7e12094bca658a91463d8756c4889",
-  "shellApi": 84,
+  "shellHash": "d1153ac73605ac7433504ab6d1c6c9b0bd4066329bb75385a04aff135df40a97",
+  "shellApi": 85,
   "notes": [
-    "Clips Twitch et Dérusheur : les paroles sont lues avec plus de soin, les sous-titres correspondent enfin à ce qui est dit, au bon moment (avant, des phrases étaient mal lues et affichées jusqu'à 4 s trop tard). Un clip déjà monté, ou un live déjà dérushé, est relu une fois. À installer avec « Mise à jour complète »."
+    "Nouvel espace « Collaborations » (Administratif) : relie ta boîte Gmail avec un mot de passe d'application, le Studio garde seulement les demandes de collaboration et les trie seul (Fiable, À vérifier, Arnaque probable) en disant pourquoi. Lecture seule : aucun mail envoyé, supprimé ni marqué comme lu. À installer avec « Mise à jour complète »."
   ]
 }
