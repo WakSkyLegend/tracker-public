@@ -1,9 +1,9 @@
 {
-  "version": "3.132.0",
+  "version": "3.133.0",
   "needsShell": 15,
-  "shellHash": "c5d2d48956d6acb55ebaf458df8add331486b238488cc6f172ba21f0a85c9018",
-  "shellApi": 83,
+  "shellHash": "ec9681918832e1bb5b5eaee2739e79001fb7e12094bca658a91463d8756c4889",
+  "shellApi": 84,
   "notes": [
-    "Génération de ressources : la durée d'une chanson est maintenant approximative (± 12 %, chaque proposition un peu différente) et une vraie fin est demandée. Le bouton Corbeille d'une musique ne retire plus que celle-ci, et « Choisir plusieurs » en retire plusieurs d'un coup (restaurables depuis Corbeille). À installer avec « Mise à jour complète »."
+    "Clips Twitch et Dérusheur : les paroles sont lues avec plus de soin, les sous-titres correspondent enfin à ce qui est dit, au bon moment (avant, des phrases étaient mal lues et affichées jusqu'à 4 s trop tard). Un clip déjà monté, ou un live déjà dérushé, est relu une fois. À installer avec « Mise à jour complète »."
   ]
 }
