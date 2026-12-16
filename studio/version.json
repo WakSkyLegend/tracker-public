@@ -1,9 +1,9 @@
 {
-  "version": "3.130.1",
+  "version": "3.131.0",
   "needsShell": 15,
-  "shellHash": "79cbc831798ef102b447cc3b20443e36be2353a62497122dfa3aa2f8029c1a7a",
-  "shellApi": 81,
+  "shellHash": "b5f2372e537812c7679e30605dd188672706050a62f17fcb773d4d11eb2e2223",
+  "shellApi": 82,
   "notes": [
-    "Synchronisation entre PC réparée : un fichier trop gros n’est plus remplacé par la vieille version en ligne. Les images d’effacement du Montage sont rangées à part (Data\\outils\\effacements, gardé sur ce PC) : la copie des outils passe de 447 à 39 Mo et repart vers l’autre PC. Les images inutilisées depuis plus d’un jour sont retirées. À installer avec « Mise à jour complète »."
+    "Génération de ressources : jusqu'à 10 propositions d'un coup, et chacune arrive dans ta galerie dès qu'elle est finie, sans attendre les autres. Les musiques ont un nouveau lecteur, une par ligne : gros bouton lecture et forme du son sur toute la largeur, pour cliquer au moment voulu. À installer avec « Mise à jour complète »."
   ]
 }
