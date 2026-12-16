@@ -1,9 +1,9 @@
 {
-  "version": "3.129.0",
+  "version": "3.130.1",
   "needsShell": 15,
-  "shellHash": "2f5e3c671000e1e33b0748eee7b793ae73977ef99b8f7a1baa20000c7c88758d",
-  "shellApi": 80,
+  "shellHash": "79cbc831798ef102b447cc3b20443e36be2353a62497122dfa3aa2f8029c1a7a",
+  "shellApi": 81,
   "notes": [
-    "Copie de sécurité du jour : plus de limite de 200 Mo. Les gros fichiers (outils, musiques) sont rangés une seule fois dans Sauvegardes\\gros-fichiers et ne sont plus recopiés : la copie se fait chaque jour, sans gel, et se restaure. Elle ne saute que si le disque a moins de 2 Go libres. À installer avec « Mise à jour complète »."
+    "Synchronisation entre PC réparée : un fichier trop gros n’est plus remplacé par la vieille version en ligne. Les images d’effacement du Montage sont rangées à part (Data\\outils\\effacements, gardé sur ce PC) : la copie des outils passe de 447 à 39 Mo et repart vers l’autre PC. Les images inutilisées depuis plus d’un jour sont retirées. À installer avec « Mise à jour complète »."
   ]
 }
