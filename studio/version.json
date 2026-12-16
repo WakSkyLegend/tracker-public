@@ -1,9 +1,9 @@
 {
-  "version": "3.127.1",
+  "version": "3.128.0",
   "needsShell": 15,
-  "shellHash": "cc55bbd95884249ba70df8fdbd47aaa41084868e7dc27e8dde896df3351125a7",
-  "shellApi": 78,
+  "shellHash": "19d92d0ee18d54e4e5b9a20f12c1dd46ea2d177f5efb6f0731b03e5118d29927",
+  "shellApi": 79,
   "notes": [
-    "Clips Twitch : les sous-titres tombent maintenant au moment exact où chaque mot est dit (avant, une phrase pouvait s'afficher plusieurs secondes trop tôt ou trop tard), et le titre du montage n'affiche plus le nom de la personne qui a fait le clip. À installer avec « Mise à jour complète ». Un clip déjà monté est refait la prochaine fois que tu cliques sur « Monter »."
+    "Musiques : nouveau choix « Chansons avec voix », une IA qui chante tes paroles (ou une musique sans voix), créée sur ton PC, gratuite, utilisable dans tes vidéos et tes streams. Le Studio la télécharge seul la première fois (12,5 Go, une dizaine de minutes) : rien à installer toi-même. Tu peux quitter la page pendant la création. À installer avec « Mise à jour complète »."
   ]
 }
