@@ -1,9 +1,9 @@
 {
-  "version": "3.131.0",
+  "version": "3.132.0",
   "needsShell": 15,
-  "shellHash": "b5f2372e537812c7679e30605dd188672706050a62f17fcb773d4d11eb2e2223",
-  "shellApi": 82,
+  "shellHash": "c5d2d48956d6acb55ebaf458df8add331486b238488cc6f172ba21f0a85c9018",
+  "shellApi": 83,
   "notes": [
-    "Génération de ressources : jusqu'à 10 propositions d'un coup, et chacune arrive dans ta galerie dès qu'elle est finie, sans attendre les autres. Les musiques ont un nouveau lecteur, une par ligne : gros bouton lecture et forme du son sur toute la largeur, pour cliquer au moment voulu. À installer avec « Mise à jour complète »."
+    "Génération de ressources : la durée d'une chanson est maintenant approximative (± 12 %, chaque proposition un peu différente) et une vraie fin est demandée. Le bouton Corbeille d'une musique ne retire plus que celle-ci, et « Choisir plusieurs » en retire plusieurs d'un coup (restaurables depuis Corbeille). À installer avec « Mise à jour complète »."
   ]
 }
