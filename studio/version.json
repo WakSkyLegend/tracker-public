@@ -1,9 +1,9 @@
 {
-  "version": "3.134.0",
+  "version": "3.136.0",
   "needsShell": 15,
-  "shellHash": "d1153ac73605ac7433504ab6d1c6c9b0bd4066329bb75385a04aff135df40a97",
-  "shellApi": 85,
+  "shellHash": "c0c5d62929b401e7963bde6967b4625ae6a3c3366b2a95f237a89ae77f1f470d",
+  "shellApi": 86,
   "notes": [
-    "Nouvel espace « Collaborations » (Administratif) : relie ta boîte Gmail avec un mot de passe d'application, le Studio garde seulement les demandes de collaboration et les trie seul (Fiable, À vérifier, Arnaque probable) en disant pourquoi. Lecture seule : aucun mail envoyé, supprimé ni marqué comme lu. À installer avec « Mise à jour complète »."
+    "Synchronisation des outils : la copie des outils pesait 55 Mo et ne partait plus sur ton autre PC (limite 50 Mo). Les gros projets de Miniatures et les musiques générées sont maintenant rangés chacun dans leur fichier : la copie passe à moins de 1 Mo. Rien n'est retiré de tes outils."
   ]
 }
