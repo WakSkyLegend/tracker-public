@@ -1,9 +1,9 @@
 {
-  "version": "3.136.0",
+  "version": "3.138.1",
   "needsShell": 15,
-  "shellHash": "c0c5d62929b401e7963bde6967b4625ae6a3c3366b2a95f237a89ae77f1f470d",
-  "shellApi": 86,
+  "shellHash": "8d61e810dd5a70ad66601bbc0c943013224ebc97f2f5d87fac0bbb7baa0192f1",
+  "shellApi": 89,
   "notes": [
-    "Synchronisation des outils : la copie des outils pesait 55 Mo et ne partait plus sur ton autre PC (limite 50 Mo). Les gros projets de Miniatures et les musiques générées sont maintenant rangés chacun dans leur fichier : la copie passe à moins de 1 Mo. Rien n'est retiré de tes outils."
+    "Mon site > Gestion : la publication donne maintenant le nom « WakSkyLegend » à chaque envoi. Sans cela, elle aurait échoué sur ton PC (Git n'y a pas de nom d'auteur enregistré). Les fichiers propres au site en ligne (CNAME, .nojekyll) ne sont jamais touchés."
   ]
 }
